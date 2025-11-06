@@ -1,0 +1,11 @@
+/vendor/
+.env
+.DS_Store
+/assets/uploads/*
+/admin/uploads/*
+*.log
+*.cache
+config.php
+/DATABASE FILE/
+composer.lock
+node_modules/
